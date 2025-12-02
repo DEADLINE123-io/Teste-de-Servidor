@@ -1,0 +1,12 @@
+.caixa {
+    padding: 25%;
+    margin: 10%;
+    border: 10px solid blue;
+    background-color: aquamarine;
+    text-align: center;
+}
+
+img {
+    margin: 0% auto;
+    display: block;
+}
